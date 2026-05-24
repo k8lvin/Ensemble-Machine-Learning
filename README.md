@@ -61,54 +61,6 @@ By working through the notebook, you should be able to:
 
 ---
 
-## Setup Instructions
-
-### 1) Clone the repository
-
-```bash
-git clone <your-repo-url>
-cd Ensemble-Machine-Learning
-```
-
-### 2) Create and activate a virtual environment (recommended)
-
-**macOS/Linux**
-```bash
-python -m venv .venv
-source .venv/bin/activate
-```
-
-**Windows (PowerShell)**
-```powershell
-python -m venv .venv
-.venv\Scripts\Activate.ps1
-```
-
-### 3) Install dependencies
-
-If you already have a `requirements.txt`, use it:
-
-```bash
-pip install -r requirements.txt
-```
-
-Otherwise install core packages manually:
-
-```bash
-pip install jupyter numpy pandas scikit-learn xgboost matplotlib
-```
-
-### 4) Launch Jupyter
-
-```bash
-jupyter notebook
-```
-
-Open:
-- `ensemble_models.ipynb`
-
----
-
 ## How to Use the Notebook Effectively
 
 1. Run cells in order from top to bottom.
